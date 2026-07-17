@@ -1,0 +1,221 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#000;
+    color:#fff;
+}
+
+.hero{
+    position:relative;
+    height:100vh;
+    background:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.65);
+}
+
+nav{
+    position:relative;
+    z-index:2;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 60px;
+}
+
+.logo{
+    width:170px;
+}
+
+.sign-btn{
+    background:#e50914;
+    color:#fff;
+    border:none;
+    padding:10px 22px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    max-width:700px;
+    margin:auto;
+    text-align:center;
+    top:50%;
+    transform:translateY(-50%);
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:58px;
+    line-height:1.2;
+}
+
+.hero-content h3{
+    margin:20px 0;
+    font-weight:400;
+}
+
+.hero-content p{
+    margin-bottom:25px;
+}
+
+.email-box{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.email-box input{
+    width:350px;
+    padding:15px;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+}
+
+.email-box button{
+    background:#e50914;
+    color:#fff;
+    border:none;
+    padding:15px 30px;
+    font-size:18px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.movies{
+    padding:60px;
+}
+
+.movies h2{
+    margin-bottom:30px;
+}
+
+.movie-row{
+    display:flex;
+    gap:20px;
+    overflow-x:auto;
+    padding-bottom:20px;
+}
+
+.movie-row::-webkit-scrollbar{
+    display:none;
+}
+
+.card{
+    min-width:220px;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.card img{
+    width:100%;
+    border-radius:8px;
+}
+
+.card:hover{
+    transform:scale(1.08);
+}
+
+.feature{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 60px;
+    flex-wrap:wrap;
+}
+
+.feature img{
+    width:500px;
+    max-width:100%;
+    border-radius:10px;
+}
+
+.text{
+    max-width:500px;
+}
+
+.text h2{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.faq{
+    padding:70px 60px;
+}
+
+.faq h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.accordion{
+    width:100%;
+    background:#303030;
+    color:white;
+    border:none;
+    padding:20px;
+    text-align:left;
+    font-size:22px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+.answer{
+    background:#444;
+    display:none;
+    padding:20px;
+    font-size:18px;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:#999;
+}
+
+@media(max-width:768px){
+
+nav{
+    padding:20px;
+}
+
+.logo{
+    width:120px;
+}
+
+.hero-content h1{
+    font-size:40px;
+}
+
+.movies,
+.feature,
+.faq{
+    padding:30px;
+}
+
+.feature{
+    text-align:center;
+}
+
+.email-box input{
+    width:100%;
+}
+
+.email-box button{
+    width:100%;
+}
+
+}
